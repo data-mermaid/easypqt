@@ -61,7 +61,6 @@ app_server <- auth0_server(function(input, output, session) {
 
     # - benthic attributes
     r$benthic_attributes <- mermaidr::mermaid_get_reference("benthicattributes") %>%
-      dplyr::filter(status == "Open") %>%
       dplyr::pull(name)
 
     # - growth forms

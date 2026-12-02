@@ -171,8 +171,10 @@ check_valid_values <- function(r, lookup) {
   template_lookup <- lookup[["column"]]
   actual_lookup <- lookup[["value"]]
 
-  valid_values <- r$template_choices[[template_lookup]][["value"]]
-  actual_values <- unique(r$annotations_raw[[actual_lookup]])
+  valid_values <- r$template_choices[[template_lookup]][["value"]] %>%
+    tolower()
+  actual_values <- unique(r$annotations_raw[[actual_lookup]]) %>%
+    tolower()
 
   invalid_values <- setdiff(actual_values, valid_values)
 

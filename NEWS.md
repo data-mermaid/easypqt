@@ -1,3 +1,7 @@
+# easypqt 0.4.1
+
+* Fix bugs related to new ReefCloud export format, MERMAID references from API in lowercase
+
 # easypqt 0.4.0
 
 * Improve code around reactive values, streamlines resetting flow and reduces bugs.
