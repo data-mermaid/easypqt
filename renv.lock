@@ -2086,12 +2086,13 @@
         "tidyverse"
       ],
       "VignetteBuilder": "knitr",
+      "Config/roxygen2/version": "8.0.0",
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
       "RemoteRepo": "mermaidr",
       "RemoteUsername": "data-mermaid",
-      "RemoteRef": "HEAD",
-      "RemoteSha": "2c8956c1de1ae504acdce540848f3bbf707e8c23",
+      "RemoteRef": "dev",
+      "RemoteSha": "2b20e95bd77773e24db9dac3b14ded515aa8a6ba",
       "NeedsCompilation": "no",
       "Author": "Sharla Gelfand [aut, cre], Wildlife Conservation Society [cph, fnd]",
       "Maintainer": "Sharla Gelfand <sharla.gelfand@gmail.com>"
