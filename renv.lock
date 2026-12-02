@@ -2042,7 +2042,7 @@
     },
     "mermaidr": {
       "Package": "mermaidr",
-      "Version": "2.0.0",
+      "Version": "2.0.1",
       "Source": "GitHub",
       "Title": "Interface to the 'MERMAID' API",
       "Authors@R": "c(person(given = \"Sharla\", family = \"Gelfand\", role = c(\"aut\", \"cre\"), email = \"sharla.gelfand@gmail.com\"), person(given = \"Wildlife Conservation Society\", role = c(\"cph\", \"fnd\")))",
@@ -2091,8 +2091,8 @@
       "RemoteHost": "api.github.com",
       "RemoteRepo": "mermaidr",
       "RemoteUsername": "data-mermaid",
-      "RemoteRef": "dev",
-      "RemoteSha": "2b20e95bd77773e24db9dac3b14ded515aa8a6ba",
+      "RemoteRef": "HEAD",
+      "RemoteSha": "3000c635211363bd8aba9332dcfe11a9f7dcc31c",
       "NeedsCompilation": "no",
       "Author": "Sharla Gelfand [aut, cre], Wildlife Conservation Society [cph, fnd]",
       "Maintainer": "Sharla Gelfand <sharla.gelfand@gmail.com>"
